@@ -15,7 +15,7 @@ class ChartDetails:
 	GroupType = 0 # int32 - 0 = Series Not Grouped, 1 = Series are Grouped
 	Legend = ChartLegend() # ChartLegend class
 	ShowTitle = True
-	TitleFont = FontOptions # FontOptions class
+	TitleFont = FontOptions() # FontOptions class
 	TitlePos = [0.5, 0.05] # floatvec - Title Pos in perc
 	Layout = ChartLayout() # ChartLayout class
 	Animation = ChartAnimation() # ChartAnimation class
